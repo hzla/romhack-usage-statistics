@@ -1,0 +1,198 @@
+{
+  "title": "Vintage White Plus",
+  "generatedAt": "2026-05-18T02:10:00.546270Z",
+  "familyKey": "horsea",
+  "familyMembers": [
+    "Horsea",
+    "Kingdra",
+    "Seadra"
+  ],
+  "speciesEntries": {
+    "Kingdra": {
+      "byMinDepth": {
+        "1": {
+          "runCount": 7,
+          "averageParticipationPct": 13.8,
+          "averageRunDepthStep": null,
+          "averageRunDepthPct": null,
+          "averageBattlesUsed": 2.1,
+          "topBattles": [
+            {
+              "usageKey": "311",
+              "displayName": "Team Plasma Grunt32 - Chargestone Cave",
+              "leadLevel": 63,
+              "partyCount": 2,
+              "ownedCount": 2,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "491",
+              "displayName": "PkMn Trainer Bianca4",
+              "leadLevel": 62,
+              "partyCount": 1,
+              "ownedCount": 1,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "492",
+              "displayName": "PkMn Trainer Bianca5",
+              "leadLevel": 61,
+              "partyCount": 1,
+              "ownedCount": 1,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "298",
+              "displayName": "Team Plasma Grunt19 - Chargestone Cave",
+              "leadLevel": 63,
+              "partyCount": 1,
+              "ownedCount": 1,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "300",
+              "displayName": "Team Plasma Grunt21 - Chargestone Cave",
+              "leadLevel": 64,
+              "partyCount": 1,
+              "ownedCount": 1,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "95",
+              "displayName": "Clerk F Katie - Driftveil City",
+              "leadLevel": 54,
+              "partyCount": 1,
+              "ownedCount": 2,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "168",
+              "displayName": "Clerk M Isaac - Driftveil City",
+              "leadLevel": 54,
+              "partyCount": 1,
+              "ownedCount": 2,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "24",
+              "displayName": "Leader Clay",
+              "leadLevel": 56,
+              "partyCount": 1,
+              "ownedCount": 2,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "258",
+              "displayName": "Scientist Maria - Route 6",
+              "leadLevel": 51,
+              "partyCount": 1,
+              "ownedCount": 2,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "117",
+              "displayName": "Scientist Naoko - Chargestone Cave",
+              "leadLevel": 62,
+              "partyCount": 1,
+              "ownedCount": 2,
+              "participationPct": 50
+            }
+          ]
+        }
+      }
+    }
+  },
+  "familyCombined": {
+    "byMinDepth": {
+      "1": {
+        "runCount": 7,
+        "averageParticipationPct": 13.8,
+        "averageRunDepthStep": null,
+        "averageRunDepthPct": null,
+        "averageBattlesUsed": 2.1,
+        "topBattles": [
+          {
+            "usageKey": "311",
+            "displayName": "Team Plasma Grunt32 - Chargestone Cave",
+            "leadLevel": 63,
+            "partyCount": 2,
+            "ownedCount": 2,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "491",
+            "displayName": "PkMn Trainer Bianca4",
+            "leadLevel": 62,
+            "partyCount": 1,
+            "ownedCount": 1,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "492",
+            "displayName": "PkMn Trainer Bianca5",
+            "leadLevel": 61,
+            "partyCount": 1,
+            "ownedCount": 1,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "298",
+            "displayName": "Team Plasma Grunt19 - Chargestone Cave",
+            "leadLevel": 63,
+            "partyCount": 1,
+            "ownedCount": 1,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "300",
+            "displayName": "Team Plasma Grunt21 - Chargestone Cave",
+            "leadLevel": 64,
+            "partyCount": 1,
+            "ownedCount": 1,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "95",
+            "displayName": "Clerk F Katie - Driftveil City",
+            "leadLevel": 54,
+            "partyCount": 1,
+            "ownedCount": 2,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "168",
+            "displayName": "Clerk M Isaac - Driftveil City",
+            "leadLevel": 54,
+            "partyCount": 1,
+            "ownedCount": 2,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "24",
+            "displayName": "Leader Clay",
+            "leadLevel": 56,
+            "partyCount": 1,
+            "ownedCount": 2,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "258",
+            "displayName": "Scientist Maria - Route 6",
+            "leadLevel": 51,
+            "partyCount": 1,
+            "ownedCount": 2,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "117",
+            "displayName": "Scientist Naoko - Chargestone Cave",
+            "leadLevel": 62,
+            "partyCount": 1,
+            "ownedCount": 2,
+            "participationPct": 50
+          }
+        ]
+      }
+    }
+  }
+}

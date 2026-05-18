@@ -1,0 +1,186 @@
+{
+  "title": "Vintage White Plus",
+  "generatedAt": "2026-05-18T02:10:00.546270Z",
+  "maxStep": 0,
+  "defaultMinDepth": 1,
+  "milestones": [],
+  "byMinDepth": {
+    "1": {
+      "runCount": 142,
+      "importantTrainerBattles": [
+        {
+          "displayName": "Leader Chili",
+          "sourceDisplayName": "Leader Chili",
+          "usageKey": "11",
+          "trId": 11,
+          "leadLevel": 14,
+          "maxLevel": 15,
+          "runCount": 20,
+          "reachedCount": 20,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Cilan",
+          "sourceDisplayName": "Leader Cilan",
+          "usageKey": "12",
+          "trId": 12,
+          "leadLevel": 14,
+          "maxLevel": 15,
+          "runCount": 6,
+          "reachedCount": 6,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Cress",
+          "sourceDisplayName": "Leader Cress",
+          "usageKey": "13",
+          "trId": 13,
+          "leadLevel": 14,
+          "maxLevel": 15,
+          "runCount": 6,
+          "reachedCount": 6,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Lenora",
+          "sourceDisplayName": "Leader Lenora",
+          "usageKey": "21",
+          "trId": 21,
+          "leadLevel": 25,
+          "maxLevel": 28,
+          "runCount": 82,
+          "reachedCount": 82,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Burgh",
+          "sourceDisplayName": "Leader Burgh",
+          "usageKey": "22",
+          "trId": 22,
+          "leadLevel": 33,
+          "maxLevel": 35,
+          "runCount": 59,
+          "reachedCount": 59,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Elesa",
+          "sourceDisplayName": "Leader Elesa",
+          "usageKey": "23",
+          "trId": 23,
+          "leadLevel": 42,
+          "maxLevel": 44,
+          "runCount": 38,
+          "reachedCount": 38,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Clay",
+          "sourceDisplayName": "Leader Clay",
+          "usageKey": "24",
+          "trId": 24,
+          "leadLevel": 56,
+          "maxLevel": 58,
+          "runCount": 24,
+          "reachedCount": 24,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Skyla",
+          "sourceDisplayName": "Leader Skyla",
+          "usageKey": "25",
+          "trId": 25,
+          "leadLevel": 65,
+          "maxLevel": 67,
+          "runCount": 11,
+          "reachedCount": 11,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Brycen",
+          "sourceDisplayName": "Leader Brycen",
+          "usageKey": "131",
+          "trId": 131,
+          "leadLevel": 74,
+          "maxLevel": 74,
+          "runCount": 13,
+          "reachedCount": 13,
+          "endedCount": null
+        },
+        {
+          "displayName": "Leader Iris",
+          "sourceDisplayName": "Leader Iris",
+          "usageKey": "132",
+          "trId": 132,
+          "leadLevel": 86,
+          "maxLevel": 86,
+          "runCount": 11,
+          "reachedCount": 11,
+          "endedCount": null
+        },
+        {
+          "displayName": "Champion Alder",
+          "sourceDisplayName": "Champion Alder",
+          "usageKey": "407",
+          "trId": 407,
+          "leadLevel": 100,
+          "maxLevel": 100,
+          "runCount": 1,
+          "reachedCount": 1,
+          "endedCount": null
+        },
+        {
+          "displayName": "Elite Four Caitlin",
+          "sourceDisplayName": "Elite Four Caitlin",
+          "usageKey": "231",
+          "trId": 231,
+          "leadLevel": 100,
+          "maxLevel": 100,
+          "runCount": 9,
+          "reachedCount": 9,
+          "endedCount": null
+        },
+        {
+          "displayName": "Elite Four Grimsley",
+          "sourceDisplayName": "Elite Four Grimsley",
+          "usageKey": "230",
+          "trId": 230,
+          "leadLevel": 100,
+          "maxLevel": 100,
+          "runCount": 9,
+          "reachedCount": 9,
+          "endedCount": null
+        },
+        {
+          "displayName": "Elite Four Marshal",
+          "sourceDisplayName": "Elite Four Marshal",
+          "usageKey": "229",
+          "trId": 229,
+          "leadLevel": 100,
+          "maxLevel": 100,
+          "runCount": 9,
+          "reachedCount": 9,
+          "endedCount": null
+        },
+        {
+          "displayName": "Elite Four Shauntal",
+          "sourceDisplayName": "Elite Four Shauntal",
+          "usageKey": "228",
+          "trId": 228,
+          "leadLevel": 100,
+          "maxLevel": 100,
+          "runCount": 9,
+          "reachedCount": 9,
+          "endedCount": null
+        }
+      ],
+      "topRunEnders": [],
+      "starterGiftGroups": [],
+      "topPokemonByAverageDepth": [],
+      "runDepth": {
+        "available": false,
+        "reason": "no_trainer_order"
+      }
+    }
+  }
+}

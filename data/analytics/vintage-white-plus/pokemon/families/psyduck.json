@@ -1,0 +1,290 @@
+{
+  "title": "Vintage White Plus",
+  "generatedAt": "2026-05-18T02:10:00.546270Z",
+  "familyKey": "psyduck",
+  "familyMembers": [
+    "Golduck",
+    "Psyduck"
+  ],
+  "speciesEntries": {
+    "Golduck": {
+      "byMinDepth": {
+        "1": {
+          "runCount": 63,
+          "averageParticipationPct": 46.3,
+          "averageRunDepthStep": null,
+          "averageRunDepthPct": null,
+          "averageBattlesUsed": 3.4,
+          "topBattles": [
+            {
+              "usageKey": "22",
+              "displayName": "Leader Burgh",
+              "leadLevel": 33,
+              "partyCount": 19,
+              "ownedCount": 31,
+              "participationPct": 61
+            },
+            {
+              "usageKey": "21",
+              "displayName": "Leader Lenora",
+              "leadLevel": 25,
+              "partyCount": 19,
+              "ownedCount": 39,
+              "participationPct": 49
+            },
+            {
+              "usageKey": "65",
+              "displayName": "PkMn Trainer N2",
+              "leadLevel": 21,
+              "partyCount": 16,
+              "ownedCount": 18,
+              "participationPct": 89
+            },
+            {
+              "usageKey": "87",
+              "displayName": "School Kid Lydia",
+              "leadLevel": 24,
+              "partyCount": 12,
+              "ownedCount": 15,
+              "participationPct": 80
+            },
+            {
+              "usageKey": "403",
+              "displayName": "PkMn Trainer Cheren13",
+              "leadLevel": 37,
+              "partyCount": 11,
+              "ownedCount": 19,
+              "participationPct": 58
+            },
+            {
+              "usageKey": "295",
+              "displayName": "Team Plasma Grunt16",
+              "leadLevel": 31,
+              "partyCount": 9,
+              "ownedCount": 13,
+              "participationPct": 69
+            },
+            {
+              "usageKey": "198",
+              "displayName": "Harlequin Louis - Castelia City",
+              "leadLevel": 34,
+              "partyCount": 7,
+              "ownedCount": 11,
+              "participationPct": 64
+            },
+            {
+              "usageKey": "552",
+              "displayName": "Team Plasma Grunt35",
+              "leadLevel": 32,
+              "partyCount": 7,
+              "ownedCount": 11,
+              "participationPct": 64
+            },
+            {
+              "usageKey": "86",
+              "displayName": "School Kid Carter - Nacrene City",
+              "leadLevel": 23,
+              "partyCount": 6,
+              "ownedCount": 7,
+              "participationPct": 86
+            },
+            {
+              "usageKey": "279",
+              "displayName": "Team Plasma Grunt13",
+              "leadLevel": 41,
+              "partyCount": 6,
+              "ownedCount": 9,
+              "participationPct": 67
+            }
+          ]
+        }
+      }
+    },
+    "Psyduck": {
+      "byMinDepth": {
+        "1": {
+          "runCount": 56,
+          "averageParticipationPct": 58.3,
+          "averageRunDepthStep": null,
+          "averageRunDepthPct": null,
+          "averageBattlesUsed": 1.6,
+          "topBattles": [
+            {
+              "usageKey": "11",
+              "displayName": "Leader Chili",
+              "leadLevel": 14,
+              "partyCount": 20,
+              "ownedCount": 20,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "18",
+              "displayName": "Twins Kumi & Amy",
+              "leadLevel": 16,
+              "partyCount": 9,
+              "ownedCount": 9,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "65",
+              "displayName": "PkMn Trainer N2",
+              "leadLevel": 21,
+              "partyCount": 9,
+              "ownedCount": 30,
+              "participationPct": 30
+            },
+            {
+              "usageKey": "308",
+              "displayName": "Team Plasma Grunt29",
+              "leadLevel": 14,
+              "partyCount": 8,
+              "ownedCount": 8,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "10",
+              "displayName": "Waitress Tia - Striaton City",
+              "leadLevel": 11,
+              "partyCount": 7,
+              "ownedCount": 7,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "9",
+              "displayName": "Waiter Maxwell - Striaton City",
+              "leadLevel": 13,
+              "partyCount": 6,
+              "ownedCount": 6,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "292",
+              "displayName": "School Kid Gina - Route 3",
+              "leadLevel": 21,
+              "partyCount": 6,
+              "ownedCount": 9,
+              "participationPct": 67
+            },
+            {
+              "usageKey": "20",
+              "displayName": "PkMn Breeder Adelaide - Route 3",
+              "leadLevel": 17,
+              "partyCount": 4,
+              "ownedCount": 4,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "56",
+              "displayName": "PkMn Trainer Cheren4",
+              "leadLevel": 18,
+              "partyCount": 4,
+              "ownedCount": 4,
+              "participationPct": 100
+            },
+            {
+              "usageKey": "293",
+              "displayName": "Team Plasma Grunt14",
+              "leadLevel": 14,
+              "partyCount": 4,
+              "ownedCount": 4,
+              "participationPct": 100
+            }
+          ]
+        }
+      }
+    }
+  },
+  "familyCombined": {
+    "byMinDepth": {
+      "1": {
+        "runCount": 89,
+        "averageParticipationPct": 56.0,
+        "averageRunDepthStep": null,
+        "averageRunDepthPct": null,
+        "averageBattlesUsed": 3.4,
+        "topBattles": [
+          {
+            "usageKey": "65",
+            "displayName": "PkMn Trainer N2",
+            "leadLevel": 21,
+            "partyCount": 25,
+            "ownedCount": 44,
+            "participationPct": 57
+          },
+          {
+            "usageKey": "11",
+            "displayName": "Leader Chili",
+            "leadLevel": 14,
+            "partyCount": 20,
+            "ownedCount": 20,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "22",
+            "displayName": "Leader Burgh",
+            "leadLevel": 33,
+            "partyCount": 20,
+            "ownedCount": 33,
+            "participationPct": 61
+          },
+          {
+            "usageKey": "21",
+            "displayName": "Leader Lenora",
+            "leadLevel": 25,
+            "partyCount": 20,
+            "ownedCount": 45,
+            "participationPct": 44
+          },
+          {
+            "usageKey": "87",
+            "displayName": "School Kid Lydia",
+            "leadLevel": 24,
+            "partyCount": 14,
+            "ownedCount": 23,
+            "participationPct": 61
+          },
+          {
+            "usageKey": "403",
+            "displayName": "PkMn Trainer Cheren13",
+            "leadLevel": 37,
+            "partyCount": 11,
+            "ownedCount": 19,
+            "participationPct": 58
+          },
+          {
+            "usageKey": "18",
+            "displayName": "Twins Kumi & Amy",
+            "leadLevel": 16,
+            "partyCount": 9,
+            "ownedCount": 9,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "295",
+            "displayName": "Team Plasma Grunt16",
+            "leadLevel": 31,
+            "partyCount": 9,
+            "ownedCount": 13,
+            "participationPct": 69
+          },
+          {
+            "usageKey": "308",
+            "displayName": "Team Plasma Grunt29",
+            "leadLevel": 14,
+            "partyCount": 8,
+            "ownedCount": 8,
+            "participationPct": 100
+          },
+          {
+            "usageKey": "10",
+            "displayName": "Waitress Tia - Striaton City",
+            "leadLevel": 11,
+            "partyCount": 8,
+            "ownedCount": 8,
+            "participationPct": 100
+          }
+        ]
+      }
+    }
+  }
+}

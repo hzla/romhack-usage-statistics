@@ -1,0 +1,235 @@
+{
+  "title": "Vintage White Plus",
+  "generatedAt": "2026-05-18T02:10:00.546270Z",
+  "familyKey": "magikarp",
+  "familyMembers": [
+    "Gyarados",
+    "Gyarados-Mega",
+    "Magikarp"
+  ],
+  "speciesEntries": {
+    "Gyarados": {
+      "byMinDepth": {
+        "1": {
+          "runCount": 25,
+          "averageParticipationPct": 36.9,
+          "averageRunDepthStep": null,
+          "averageRunDepthPct": null,
+          "averageBattlesUsed": 5.6,
+          "topBattles": [
+            {
+              "usageKey": "23",
+              "displayName": "Leader Elesa",
+              "leadLevel": 42,
+              "partyCount": 9,
+              "ownedCount": 16,
+              "participationPct": 56
+            },
+            {
+              "usageKey": "89",
+              "displayName": "Team Plasma N",
+              "leadLevel": 42,
+              "partyCount": 7,
+              "ownedCount": 9,
+              "participationPct": 78
+            },
+            {
+              "usageKey": "24",
+              "displayName": "Leader Clay",
+              "leadLevel": 56,
+              "partyCount": 6,
+              "ownedCount": 9,
+              "participationPct": 67
+            },
+            {
+              "usageKey": "68",
+              "displayName": "Lady Magnolia - Nimbasa City",
+              "leadLevel": 40,
+              "partyCount": 4,
+              "ownedCount": 6,
+              "participationPct": 67
+            },
+            {
+              "usageKey": "66",
+              "displayName": "Rich Boy Cody - Nimbasa City",
+              "leadLevel": 40,
+              "partyCount": 4,
+              "ownedCount": 6,
+              "participationPct": 67
+            },
+            {
+              "usageKey": "90",
+              "displayName": "PkMn Trainer Cheren7",
+              "leadLevel": 54,
+              "partyCount": 4,
+              "ownedCount": 7,
+              "participationPct": 57
+            },
+            {
+              "usageKey": "203",
+              "displayName": "Worker Don - Driftveil City",
+              "leadLevel": 53,
+              "partyCount": 3,
+              "ownedCount": 4,
+              "participationPct": 75
+            },
+            {
+              "usageKey": "304",
+              "displayName": "Team Plasma Grunt25 - Dragonspiral Tower",
+              "leadLevel": 77,
+              "partyCount": 3,
+              "ownedCount": 6,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "310",
+              "displayName": "Team Plasma Grunt31 - Chargestone Cave",
+              "leadLevel": 63,
+              "partyCount": 3,
+              "ownedCount": 6,
+              "participationPct": 50
+            },
+            {
+              "usageKey": "76",
+              "displayName": "Worker Patton - Cold Storage",
+              "leadLevel": 53,
+              "partyCount": 3,
+              "ownedCount": 6,
+              "participationPct": 50
+            }
+          ]
+        }
+      }
+    },
+    "Magikarp": {
+      "byMinDepth": {
+        "1": {
+          "runCount": 2,
+          "averageParticipationPct": 0.0,
+          "averageRunDepthStep": null,
+          "averageRunDepthPct": null,
+          "averageBattlesUsed": 0.0,
+          "topBattles": [
+            {
+              "usageKey": "68",
+              "displayName": "Lady Magnolia - Nimbasa City",
+              "leadLevel": 40,
+              "partyCount": 0,
+              "ownedCount": 1,
+              "participationPct": 0
+            },
+            {
+              "usageKey": "131",
+              "displayName": "Leader Brycen",
+              "leadLevel": 74,
+              "partyCount": 0,
+              "ownedCount": 1,
+              "participationPct": 0
+            },
+            {
+              "usageKey": "67",
+              "displayName": "Rich Boy Rolan",
+              "leadLevel": 41,
+              "partyCount": 0,
+              "ownedCount": 1,
+              "participationPct": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "familyCombined": {
+    "byMinDepth": {
+      "1": {
+        "runCount": 25,
+        "averageParticipationPct": 36.8,
+        "averageRunDepthStep": null,
+        "averageRunDepthPct": null,
+        "averageBattlesUsed": 5.6,
+        "topBattles": [
+          {
+            "usageKey": "23",
+            "displayName": "Leader Elesa",
+            "leadLevel": 42,
+            "partyCount": 9,
+            "ownedCount": 16,
+            "participationPct": 56
+          },
+          {
+            "usageKey": "89",
+            "displayName": "Team Plasma N",
+            "leadLevel": 42,
+            "partyCount": 7,
+            "ownedCount": 9,
+            "participationPct": 78
+          },
+          {
+            "usageKey": "24",
+            "displayName": "Leader Clay",
+            "leadLevel": 56,
+            "partyCount": 6,
+            "ownedCount": 9,
+            "participationPct": 67
+          },
+          {
+            "usageKey": "66",
+            "displayName": "Rich Boy Cody - Nimbasa City",
+            "leadLevel": 40,
+            "partyCount": 4,
+            "ownedCount": 6,
+            "participationPct": 67
+          },
+          {
+            "usageKey": "68",
+            "displayName": "Lady Magnolia - Nimbasa City",
+            "leadLevel": 40,
+            "partyCount": 4,
+            "ownedCount": 7,
+            "participationPct": 57
+          },
+          {
+            "usageKey": "90",
+            "displayName": "PkMn Trainer Cheren7",
+            "leadLevel": 54,
+            "partyCount": 4,
+            "ownedCount": 7,
+            "participationPct": 57
+          },
+          {
+            "usageKey": "203",
+            "displayName": "Worker Don - Driftveil City",
+            "leadLevel": 53,
+            "partyCount": 3,
+            "ownedCount": 4,
+            "participationPct": 75
+          },
+          {
+            "usageKey": "304",
+            "displayName": "Team Plasma Grunt25 - Dragonspiral Tower",
+            "leadLevel": 77,
+            "partyCount": 3,
+            "ownedCount": 6,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "310",
+            "displayName": "Team Plasma Grunt31 - Chargestone Cave",
+            "leadLevel": 63,
+            "partyCount": 3,
+            "ownedCount": 6,
+            "participationPct": 50
+          },
+          {
+            "usageKey": "76",
+            "displayName": "Worker Patton - Cold Storage",
+            "leadLevel": 53,
+            "partyCount": 3,
+            "ownedCount": 6,
+            "participationPct": 50
+          }
+        ]
+      }
+    }
+  }
+}
